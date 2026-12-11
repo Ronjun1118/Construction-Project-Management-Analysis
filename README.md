@@ -325,7 +325,42 @@ The original dataset was preserved in the `Raw_Data` worksheet, while all data c
 
 The dataset was reviewed and processed using Excel data cleaning and validation techniques to prepare it for exploratory data analysis, KPI development, pivot tables, and dashboard creation.
 
+### 4.1 Report Form Status Analysis
 
+**Objective**
+
+Analyze the distribution of construction report form statuses to evaluate overall project progress and identify outstanding work.
+
+**Methodology**
+
+- Created a Pivot Table to summarize report forms by status.
+- Calculated the percentage distribution of Closed, Open, and Unknown report forms.
+- Created a Pie Chart in Microsoft Excel to visualize the status distribution.
+- Used dynamic Excel formulas to calculate chart labels and percentages.
+
+**Analysis Results**
+
+| Report Form Status | Total Forms | Percentage |
+|---|---:|---:|
+| Closed | 7,535 | 73.48% |
+| Open | 2,717 | 26.50% |
+| Unknown | 2 | 0.02% |
+| **Total** | **10,254** | **100.00%** |
+
+**Key Findings**
+
+- The dataset contains 10,254 report forms across eight construction projects.
+- Approximately 73.48% of all report forms have been closed.
+- A total of 2,717 report forms remain open, representing 26.50% of all records.
+- Only two report forms have an unknown status, representing 0.02% of the dataset.
+
+**Business Recommendations**
+
+- Prioritize the review and resolution of outstanding report forms.
+- Conduct project-level analysis to identify projects with lower closure rates.
+- Investigate report forms with unknown statuses to improve data quality.
+- Monitor report form closure rates regularly to support project management decisions.
+  
 ## Dashboard
 Coming soon.
 
