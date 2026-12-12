@@ -360,6 +360,47 @@ Analyze the distribution of construction report form statuses to evaluate overal
 - Conduct project-level analysis to identify projects with lower closure rates.
 - Investigate report forms with unknown statuses to improve data quality.
 - Monitor report form closure rates regularly to support project management decisions.
+
+### 4.2 Project Performance Analysis
+
+**Objective**
+
+Evaluate individual construction project performance by comparing report form volumes, outstanding report forms, and closure rates across eight projects.
+
+**Methodology**
+
+- Created a Pivot Table to summarize report forms by project and status.
+- Sorted projects by total report form volume.
+- Calculated individual project closure rates using Excel's IFERROR function.
+- Created a Stacked Bar Chart to compare Closed, Open, and Unknown report forms across projects.
+
+**Key Findings**
+
+- Project 1328 has the highest report form volume, with 4,043 records.
+- Project 1328 has 1,399 open report forms, accounting for approximately 65.40% of all outstanding forms.
+- Project 1340 has the highest closure rate of 93.95%.
+- Projects 1343 and 1345 both achieved a closure rate of 91.92%.
+- Project 1335 has the lowest closure rate of 55.85%, followed by Project 1338 at 58.82%.
+- Three of the eight projects have closure rates below the overall closure rate of 73.48%.
+- Both report forms with unknown statuses belong to Project 1329.
+
+**Business Recommendations**
+
+- Prioritize Project 1328 due to its high volume of outstanding report forms.
+- Investigate factors contributing to lower closure rates in Projects 1335 and 1338.
+- Review the processes used by projects with higher closure rates to identify potential best practices.
+- Investigate unknown report form statuses in Project 1329.
+- Establish regular project-level performance monitoring to support resource allocation and operational decision-making.
+
+**Limitations**
+
+Closure rates reflect report form status rather than overall construction completion. Project timelines, complexity, and reporting requirements should also be considered when evaluating project performance.
+
+**Data Visualizations**
+
+![Project Performance](project_performance.png)
+
+![Project Closure Rate](project_closure_rate.png)
   
 ## Dashboard
 Coming soon.
