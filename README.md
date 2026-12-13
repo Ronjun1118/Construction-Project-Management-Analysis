@@ -467,6 +467,55 @@ Completed actions are calculated by subtracting open actions from total actions,
 **Excel Skills Demonstrated**
 
 Pivot Tables, SUM aggregation, IFERROR, SORT, CHOOSE, dynamic arrays, KPI calculations, percentage analysis, data visualization, and business reporting.
+
+### 4.4 Overdue Form Analysis
+
+**Objective**
+
+Evaluate overdue report forms across construction projects to identify potential reporting delays and assess project reporting performance.
+
+**Methodology**
+
+- Validated the OverDue field for missing and invalid values.
+- Identified that the OverDue column contained Boolean data (TRUE/FALSE).
+- Created a numerical helper column named Overdue Flag using the IF function.
+- Converted TRUE values to 1 and FALSE values to 0 to support Pivot Table aggregation.
+- Created a Pivot Table to summarize total report forms and overdue forms by project.
+- Calculated overdue form rates using the IFERROR function.
+
+**Analysis Results**
+
+| Key Performance Indicator | Result |
+|---|---:|
+| Total Report Forms | 10,254 |
+| Total Projects | 8 |
+| Open Report Forms | 2,717 |
+| Recorded Overdue Forms | 0 |
+| Recorded Overdue Rate | 0.00% |
+
+**Key Findings**
+
+- No report forms were recorded as overdue across the eight construction projects.
+- The recorded overdue rate is 0.00%.
+- Although no overdue forms were identified, 2,717 report forms remain open.
+- The absence of recorded overdue forms does not necessarily indicate that all reporting deadlines have been met.
+
+**Business Recommendations**
+
+- Review the accuracy and reliability of the overdue tracking process.
+- Incorporate report form due dates into future data collection.
+- Establish automated notifications for approaching and missed deadlines.
+- Regularly monitor open and overdue report forms to support proactive project management.
+
+**Data Limitations**
+
+The dataset does not contain a dedicated Due Date field, preventing independent verification of overdue report forms.
+
+A separate chart was not created because all projects have identical overdue values. Instead, the overdue form count and rate will be displayed as KPIs in the final dashboard.
+
+**Excel Skills Demonstrated**
+
+Boolean data transformation, helper columns, IF, COUNTIF, COUNTBLANK, IFERROR, data validation, Pivot Tables, KPI calculations, and analytical decision-making.
 ## Dashboard
 Coming soon.
 
