@@ -517,6 +517,64 @@ A separate chart was not created because all projects have identical overdue val
 
 Boolean data transformation, helper columns, IF, COUNTIF, COUNTBLANK, IFERROR, data validation, Pivot Tables, KPI calculations, and analytical decision-making.
 ## Dashboard
+
+### 4.5 Report Type Analysis
+
+**Objective**
+
+Analyze construction report forms by type to identify reporting patterns, evaluate closure performance, and determine which report categories require additional management attention.
+
+**Methodology**
+
+- Created an Excel Pivot Table to categorize report forms by type and status.
+- Calculated total, closed, open, and unknown report form counts.
+- Calculated closure rates for each report type using the IFERROR function.
+- Used SORT and CHOOSE functions to create dynamically sorted summary tables.
+- Created horizontal bar charts to visualize reporting volume and closure performance.
+
+**Analysis Results**
+
+| Key Performance Indicator | Result |
+|---|---:|
+| Total Report Types | 13 |
+| Total Report Forms | 10,254 |
+| Closed Report Forms | 7,535 |
+| Open Report Forms | 2,717 |
+| Unknown Status | 2 |
+| Overall Closure Rate | 73.48% |
+
+**Report Form Volume by Type**
+
+![Report Form Volume by Type](report_type_volume.png)
+
+**Report Form Closure Rate by Type**
+
+![Report Form Closure Rate by Type](report_type_closure_rate.png)
+
+**Key Findings**
+
+- Site Management has the highest reporting volume, with 2,984 forms, representing 29.10% of all report forms.
+- Site Management also has the highest closure rate of 91.25%.
+- Quality 02 Architectural has the largest outstanding reporting workload, with 959 open forms and a closure rate of 32.32%.
+- Quality 00 General has 589 open forms and a closure rate of 49.44%.
+- Quality 02 Architectural and Quality 00 General collectively account for 56.97% of all open report forms.
+- Permits and 00 Project Management have closure rates of 0%; however, their combined reporting volume is only six forms.
+
+**Business Recommendations**
+
+- Prioritize the review and resolution of outstanding Architectural and General Quality report forms.
+- Investigate potential workflow bottlenecks contributing to low closure rates.
+- Evaluate reporting practices within high-performing categories, particularly Site Management.
+- Allocate resources based on both outstanding report volume and closure performance.
+- Establish regular monitoring of report type performance to support continuous improvement.
+
+**Data Limitations**
+
+Closure rates represent report form status rather than actual construction completion. Report types with small record counts may produce extreme closure percentages that are not representative of overall performance.
+
+**Excel Skills Demonstrated**
+
+Pivot Tables, COUNT aggregation, IFERROR, SORT, CHOOSE, dynamic arrays, percentage calculations, comparative analysis, bar charts, data visualization, and business reporting.
 Coming soon.
 
 ## Key Findings
