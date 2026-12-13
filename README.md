@@ -401,7 +401,72 @@ Closure rates reflect report form status rather than overall construction comple
 ![Project Performance](project_performance.png)
 
 ![Project Closure Rate](project_closure_rate.png)
-  
+
+### 4.3 Outstanding Action Analysis
+
+**Objective**
+
+Analyze outstanding actions across eight construction projects to evaluate action completion performance, identify unresolved workloads, and support management decision-making.
+
+**Methodology**
+
+- Created an Excel Pivot Table to summarize total actions and open actions by project.
+- Calculated completed actions, action completion rates, and open action rates.
+- Used the IFERROR function to handle calculation errors.
+- Used SORT and CHOOSE functions to dynamically organize outstanding actions in descending order.
+- Created a horizontal Bar Chart to visualize outstanding actions by project.
+
+**Analysis Results**
+
+| Key Performance Indicator | Result |
+|---|---:|
+| Total Actions | 8,865 |
+| Open Actions | 545 |
+| Completed Actions | 8,320 |
+| Action Completion Rate | 93.85% |
+| Open Action Rate | 6.15% |
+
+**Project-Level Analysis**
+
+| Project ID | Open Actions | Completion Rate |
+|---|---:|---:|
+| 1338 | 181 | 71.67% |
+| 1328 | 136 | 95.38% |
+| 1335 | 114 | 87.94% |
+| 1330 | 48 | 97.88% |
+| 1329 | 30 | 92.89% |
+| 1340 | 20 | 97.87% |
+| 1345 | 8 | 97.76% |
+| 1343 | 8 | 97.76% |
+| **Total** | **545** | **93.85%** |
+
+**Data Visualization**
+
+![Outstanding Actions by Project](outstanding_actions.png)
+
+**Key Findings**
+
+- The overall action completion rate is 93.85%, with 545 actions remaining open.
+- Project 1338 has the highest number of outstanding actions (181) and the lowest action completion rate (71.67%).
+- Project 1330 has the highest action completion rate of 97.88%.
+- Projects 1338, 1328, and 1335 collectively account for 431 outstanding actions, representing 79.08% of all open actions.
+- Three of the eight projects have action completion rates below the overall completion rate.
+
+**Business Recommendations**
+
+- Prioritize Project 1338 due to its high outstanding workload and low action completion rate.
+- Review resource allocation across Projects 1338, 1328, and 1335.
+- Investigate potential causes of unresolved actions and identify opportunities for process improvement.
+- Evaluate action management practices used by projects with higher completion rates.
+- Establish regular monitoring of outstanding actions and action completion rates to support proactive project management.
+
+**Limitations**
+
+Completed actions are calculated by subtracting open actions from total actions, assuming all non-open actions are completed. Open actions do not necessarily represent overdue actions.
+
+**Excel Skills Demonstrated**
+
+Pivot Tables, SUM aggregation, IFERROR, SORT, CHOOSE, dynamic arrays, KPI calculations, percentage analysis, data visualization, and business reporting.
 ## Dashboard
 Coming soon.
 
