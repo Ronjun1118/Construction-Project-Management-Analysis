@@ -325,6 +325,7 @@ The original dataset was preserved in the `Raw_Data` worksheet, while all data c
 
 The dataset was reviewed and processed using Excel data cleaning and validation techniques to prepare it for exploratory data analysis, KPI development, pivot tables, and dashboard creation.
 
+Phase 3: Analyze
 ### 4.1 Report Form Status Analysis
 
 **Objective**
