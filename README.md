@@ -575,7 +575,74 @@ Closure rates represent report form status rather than actual construction compl
 **Excel Skills Demonstrated**
 
 Pivot Tables, COUNT aggregation, IFERROR, SORT, CHOOSE, dynamic arrays, percentage calculations, comparative analysis, bar charts, data visualization, and business reporting.
-Coming soon.
+
+### 4.6 Monthly Reporting Trends
+
+**Objective**
+
+Analyze monthly construction reporting activity to identify historical trends, fluctuations in reporting volume, and variations in report form closure performance.
+
+**Methodology**
+
+- Created an Excel Pivot Table using the Created date field.
+- Grouped report forms by year and month.
+- Calculated monthly reporting volume and report status distribution.
+- Calculated monthly closure rates using the IFERROR function.
+- Calculated Month-over-Month (MoM) growth rates to measure changes in reporting volume.
+- Used DATEVALUE and text concatenation to combine month and year into valid Excel dates.
+- Created time-series line charts to visualize monthly reporting trends.
+
+**Analysis Results**
+
+| Key Performance Indicator | Result |
+|---|---|
+| Reporting Period | February 2019 – September 2020 |
+| Total Reporting Months | 20 |
+| Total Report Forms | 10,254 |
+| Peak Reporting Month | August 2020 |
+| Peak Monthly Reporting Volume | 1,486 |
+| Highest Monthly Open Form Count | 507 |
+| Overall Closure Rate | 73.48% |
+| Largest MoM Growth | 525.00% – April 2019 |
+| Largest MoM Decline | -51.49% – April 2020 |
+
+**Monthly Reporting Volume**
+
+![Monthly Reporting Volume](monthly_reporting_volume.png)
+
+**Monthly Reporting Volume by Status**
+
+![Monthly Reporting Volume by Status](monthly_reporting_status.png)
+
+**Key Findings**
+
+- Reporting activity generally increased throughout 2019 and into 2020.
+- August 2020 recorded the highest monthly reporting volume, with 1,486 report forms.
+- June, July, and August 2020 were the three busiest reporting months.
+- August 2020 also recorded the highest outstanding reporting workload, with 507 open forms.
+- September 2020 had the lowest closure rate of 45.28%.
+- April 2020 experienced a significant reporting volume decline of 51.49% compared with the previous month.
+- The largest percentage increase occurred in April 2019 at 525%, influenced by the relatively small reporting volume in March 2019.
+
+**Business Recommendations**
+
+- Use historical reporting trends to anticipate periods of increased reporting activity.
+- Allocate appropriate resources during periods of high reporting volume.
+- Prioritize unresolved report forms from high-volume reporting months.
+- Investigate significant fluctuations in reporting activity to identify potential operational challenges.
+- Establish monthly reporting dashboards to support proactive project management.
+
+**Data Limitations**
+
+- Monthly closure rates represent the recorded status of forms grouped by their creation month, rather than the number of forms actually closed during each month.
+- More recently created forms may have had less time to reach closure.
+- Large percentage changes may be influenced by small reporting volumes in preceding months.
+- The completeness of the final reporting month cannot be independently confirmed.
+- Changes in reporting volume do not necessarily indicate changes in construction productivity.
+
+**Excel Skills Demonstrated**
+
+Pivot Tables, date grouping, DATEVALUE, text concatenation, IFERROR, Month-over-Month growth calculations, time-series analysis, line charts, trend identification, and business reporting.
 
 ## Key Findings
 To be updated after completing the analysis.
