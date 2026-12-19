@@ -807,8 +807,57 @@ Users can dynamically explore data across projects,
 report categories, and date ranges to support operational
 monitoring and data-driven decisions.
 
-## Key Findings
-To be updated after completing the analysis.
+## Phase 6: Act – Business Insights and Recommendations
 
-## Recommendations
-To be updated based on analytical findings.
+**Status:** Completed
+
+### 6.1 Key Findings
+
+- Analyzed 10,254 report forms across 8 construction projects.
+- Achieved an overall recorded form closure rate of 73.48%
+  and an action completion rate of 93.85%.
+- Identified 2,717 open forms and 545 outstanding actions.
+- Project 1340 had the highest closure rate at 93.95%,
+  while Project 1335 had the lowest at 55.85%.
+- Projects 1338, 1328, and 1335 accounted for 79.08%
+  of all outstanding actions.
+- Architectural and general quality reports showed
+  relatively low closure rates.
+- August 2020 recorded the highest monthly reporting
+  volume, with 1,486 forms.
+
+### 6.2 Business Recommendations
+
+- Prioritize projects with high outstanding action counts.
+- Investigate low closure rates in quality-related reports.
+- Establish regular project performance reviews.
+- Assign action owners and target completion dates.
+- Use reporting trends to support resource planning.
+- Maintain accurate data and regularly refresh the dashboard.
+
+### 6.3 Data Limitations
+
+- Two report forms contain an Unknown status.
+- No overdue records were flagged, but this does not
+  confirm timely completion.
+- Additional data is needed to determine the root causes
+  of outstanding actions and low closure rates.
+
+### 6.4 Future Enhancements
+
+- Automate data cleaning using Power Query.
+- Perform advanced analysis using SQL.
+- Develop an interactive Power BI dashboard.
+- Incorporate aging analysis and overdue tracking.
+
+### 6.5 Project Conclusion
+
+Successfully completed an end-to-end construction data
+analysis project using Microsoft Excel, transforming raw
+data into an interactive dashboard and actionable business
+insights.
+
+This project demonstrates skills in data cleaning,
+exploratory data analysis, Excel formulas, PivotTables,
+data visualization, dashboard development, and business
+recommendations.
