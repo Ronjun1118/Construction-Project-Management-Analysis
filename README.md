@@ -646,6 +646,167 @@ Analyze monthly construction reporting activity to identify historical trends, f
 
 Pivot Tables, date grouping, DATEVALUE, text concatenation, IFERROR, Month-over-Month growth calculations, time-series analysis, line charts, trend identification, and business reporting.
 
+## Phase 5: Share – Dashboard Development and Visualization
+
+**Status:** Completed
+
+An interactive Construction Project Management Dashboard
+was developed using Microsoft Excel to communicate analytical
+findings and support data-driven decision-making.
+
+### 5.1 Dashboard Planning
+
+- Identified key performance indicators and visualization requirements.
+- Planned the dashboard layout for project performance monitoring.
+- Selected appropriate charts to communicate analytical findings.
+
+### 5.2 Dashboard Worksheet Setup
+
+- Created a dedicated Dashboard worksheet.
+- Organized KPI cards, charts, slicers, and timeline controls.
+- Established a consistent dashboard layout.
+
+### 5.3 KPI Card Development
+
+Created nine KPI cards to summarize overall project performance.
+
+| KPI | Result |
+|---|---:|
+| Total Report Forms | 10,254 |
+| Total Projects | 8 |
+| Form Closure Rate | 73.48% |
+| Open Forms | 2,717 |
+| Closed Forms | 7,535 |
+| Overdue Forms (recorded flag) | 0 |
+| Total Actions | 8,865 |
+| Open Actions | 545 |
+| Action Completion Rate | 93.85% |
+
+### 5.4 Dashboard Chart Development
+
+Created six charts to visualize construction project performance:
+
+- Report Form Status Distribution
+- Project Closure Rate
+- Outstanding Actions by Project
+- Report Form Volume by Type
+- Monthly Report Form Volume
+- Monthly Report Form Status Trends
+
+### 5.5 Dynamic KPI Development
+
+- Created a Dashboard_KPIs worksheet.
+- Developed supporting PivotTables for KPI calculations.
+- Used GETPIVOTDATA and IFERROR functions.
+- Connected KPI cards to dynamic PivotTable results.
+- Calculated closure and action completion percentages.
+
+### 5.6 Interactive Slicers
+
+- Added a Project slicer.
+- Added a Report Type slicer.
+- Established report connections with supporting PivotTables.
+- Enabled interactive filtering of dashboard information.
+
+### 5.7 Date Timeline
+
+- Created a timeline using the Created date field.
+- Enabled date-based filtering.
+- Connected the timeline to supporting PivotTables.
+
+### 5.8 Interactive Dashboard Charts
+
+Created a Dashboard_Charts worksheet containing supporting
+PivotTables for interactive visualizations.
+
+#### 5.8.1 Report Form Status Distribution
+
+Visualized the distribution of Open, Closed, and Unknown
+report forms using a pie chart.
+
+#### 5.8.2 Project Closure Rate
+
+Compared report form closure percentages across construction
+projects using a bar chart.
+
+#### 5.8.3 Outstanding Actions by Project
+
+Visualized outstanding actions to identify projects requiring
+additional follow-up and management attention.
+
+#### 5.8.4 Report Form Volume by Type
+
+Compared report volumes across different construction-related
+report categories.
+
+#### 5.8.5 Monthly Report Form Volume
+
+Analyzed monthly reporting activity and identified changes
+in reporting volume over time.
+
+#### 5.8.6 Monthly Report Form Status
+
+Visualized monthly Open and Closed report form trends.
+Unknown statuses were excluded from this two-status chart.
+
+### 5.9 Dashboard Formatting
+
+- Applied consistent colors and chart formatting.
+- Organized and aligned KPI cards and visualizations.
+- Added descriptive chart titles and data labels.
+- Removed unnecessary gridlines.
+- Improved dashboard readability and presentation.
+
+### 5.10 Dashboard Testing and Validation
+
+The dashboard was tested to evaluate data accuracy,
+interactive functionality, and usability.
+
+| Validation Activity | Status |
+|---|---|
+| Unfiltered KPI Validation | Completed |
+| Project Slicer Testing | Completed |
+| Report Type Slicer Testing | Completed |
+| Date Timeline Testing | Completed |
+| Combined Filter Testing | Completed |
+| Final Dashboard Verification | Completed |
+
+### 5.11 Final Interactive Dashboard
+
+![Construction Project Management Dashboard](Dashboard_Preview.png)
+
+### Excel Tools and Techniques Used
+
+- PivotTables
+- PivotCharts
+- Excel Data Model
+- Slicers
+- Date Timeline
+- GETPIVOTDATA
+- IFERROR
+- SORT
+- CHOOSE
+- Conditional Formatting
+- Dynamic KPI Calculations
+- Dashboard Visualization
+
+### Dashboard Limitations
+
+- Two report forms contain an Unknown status.
+- No records are flagged as overdue in the dataset.
+  This does not confirm that all activities were
+  completed on time.
+
+### Phase 5 Outcome
+
+The completed interactive dashboard provides a centralized
+view of construction project performance, reporting trends,
+closure rates, and outstanding actions.
+
+Users can dynamically explore data across projects,
+report categories, and date ranges to support operational
+monitoring and data-driven decisions.
+
 ## Key Findings
 To be updated after completing the analysis.
 
