@@ -87,7 +87,7 @@ This project aims to analyze construction project management data to improve vis
 - Interactive Excel dashboard
 - Key findings and actionable business recommendations
 
-- ## Phase 2: Prepare – Data Collection and Understanding
+ ## Phase 2: Prepare – Data Collection and Understanding
 
 **Status:** Completed
 
